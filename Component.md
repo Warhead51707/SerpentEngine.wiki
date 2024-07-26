@@ -28,4 +28,30 @@ Whether the component is visible.
 
 `public bool Visible { get; private set; } = true;`
 
+## Methods
+
+### Component()
+Initializes the Component.
+ 
+`public Component(bool visible)`
+
+### Add()
+Adds a Sub Component to the Component's `SubComponents`.
+
+`public virtual void Add(GameObject gameObject)`
+
+### Update()
+Updates the Component
+
+`public virtual void Update()`
+
+
+### draw()
+Draws the component and It's Sub Components.
+
+`public virtual void Draw()`
+
+
+
+
 
