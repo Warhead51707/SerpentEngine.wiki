@@ -65,3 +65,10 @@ Updates the Component
 Draws the component and It's Sub Components.
 
 `public virtual void Draw()`
+
+
+# Class Sprite
+
+Inherits: Component
+
+
