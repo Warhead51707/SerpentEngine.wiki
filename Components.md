@@ -109,20 +109,10 @@ The layer which is the sprite is on.
 
 ## Methods
 
-### Component()
-Initializes the Component.
+### Sprite()
+Initializes the Sprite.
  
-`public Component(bool visible)`
-
-### Add()
-Adds a Sub Component to the Component's `SubComponents`.
-
-`public virtual void Add(GameObject gameObject)`
-
-### Update()
-Updates the Component
-
-`public virtual void Update()`
+`public Sprite(string path)`
 
 
 ### draw()
