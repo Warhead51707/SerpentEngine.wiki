@@ -4,11 +4,11 @@ Components are various building blocks that are used to create Game Objects, suc
 
 ## List of Components
 
-Component
-Sprite
-Spritesheet
-TileGrid
-Collision
-Sound
-Tile
-TileSet
+* Component
+* Sprite
+* Spritesheet
+* TileGrid
+* Collision
+* Sound
+* Tile
+* TileSet
