@@ -129,3 +129,50 @@ Draws the component and It's Sub Components.
 Draws the component and It's Sub Components.
 
 `public virtual void Draw(Vector2 tileSize, Vector2 size)`
+
+***
+
+# Class SpriteSheet
+
+Inherits: Component
+
+Spritsheet is a component used to draw a Sprite from a sheet of textures.
+
+## Properties
+
+### CurrentSprite 
+The current Sprite the SpriteSheet is drawing.
+
+`public Sprite CurrentSprite { get; set; }`
+
+### Size
+The size in tiles of the full sheet.
+
+`public Vector2 Size { get; set; } = Vector2.Zero;`
+
+### TileSize
+The size of each tile in the sheet.
+
+`public Vector2 TileSize { get; set; } = Vector2.Zero;`
+
+## Methods
+
+### SpriteSheet(path, tileSize, size)
+Initializes the SpriteSheet.
+
+`public SpriteSheet(string path, Vector2 tileSize, Vector2 size) : base(true)`
+
+### ChangeCoordinates(coordinates)
+Changes the coordinates of the current sprite.
+
+`public void ChangeCoordinates(Vector2 coordinates)`
+
+`public void ChangeCoordinates(int coordinates)`
+
+### Draw()
+Draws the current sprite.
+
+`public override void Draw()`
+
+
+
