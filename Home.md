@@ -1,2 +1,2 @@
-# Welcome to the SerpentEngine wiki!
+Welcome to the SerpentEngine wiki!
 
