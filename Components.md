@@ -114,10 +114,18 @@ Initializes the Sprite.
  
 `public Sprite(string path)`
 
+### Clone()
+Returns a clone of the Sprite.
+
+`public Sprite Clone()`
+
 
 ### draw()
 Draws the component and It's Sub Components.
 
 `public virtual void Draw()`
 
+### draw(tileSize, size)
+Draws the component and It's Sub Components.
 
+`public virtual void Draw(Vector2 tileSize, Vector2 size)`
