@@ -10,8 +10,7 @@ Components are various building blocks that are used to create Game Objects, suc
 * TileGrid
 * [Collison](https://github.com/Warhead51707/SerpentEngine/wiki/Components#class-collison)
 * Sound
-* Tile
-* TileSet
+
 
 ***
 
