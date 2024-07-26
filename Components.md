@@ -5,7 +5,8 @@ Components are various building blocks that are used to create Game Objects, suc
 ## List of Components
 
 * [Component](https://github.com/Warhead51707/SerpentEngine/wiki/Components#class-component)
-* Sprite
+* [Sprite](https://github.com/Warhead51707/SerpentEngine/wiki/Components#class-sprite)
+
 * Spritesheet
 * TileGrid
 * Collision
