@@ -14,6 +14,9 @@ Components are various building blocks that are used to create Game Objects, suc
 * Tile
 * TileSet
 
+***
+
+
 # Class Component
 
 Component is the base class for all components, and includes the base properties and methods for one.
@@ -68,8 +71,63 @@ Draws the component and It's Sub Components.
 `public virtual void Draw()`
 
 
+***
+
+
 # Class Sprite
 
 Inherits: Component
+
+Sprite is a component used to draw a graphic.
+
+## Properties
+
+### Path
+The path to the sprites texture file.
+
+`public string Path { get; private set; }`
+
+### Scale
+The scale of the sprite.
+
+`public Vector2 Scale { get; set; } = Vector2.One;`
+
+### Coordinates
+The coordinate of the sprite in the texture.
+
+`public Vector2 Coordinates { get; set; } = Vector2.Zero;`
+
+### Rotation 
+The rotation of the sprite.
+
+`public float Rotation { get; set; } = 0f;`
+
+### Layer 
+The layer which is the sprite is on.
+
+`public float Layer { get; set; } = 0f;`
+
+## Methods
+
+### Component()
+Initializes the Component.
+ 
+`public Component(bool visible)`
+
+### Add()
+Adds a Sub Component to the Component's `SubComponents`.
+
+`public virtual void Add(GameObject gameObject)`
+
+### Update()
+Updates the Component
+
+`public virtual void Update()`
+
+
+### draw()
+Draws the component and It's Sub Components.
+
+`public virtual void Draw()`
 
 
