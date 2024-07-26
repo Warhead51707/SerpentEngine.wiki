@@ -8,7 +8,7 @@ Components are various building blocks that are used to create Game Objects, suc
 * [Sprite](https://github.com/Warhead51707/SerpentEngine/wiki/Components#class-sprite)
 * [SpriteSheet](https://github.com/Warhead51707/SerpentEngine/wiki/Components#class-spritesheet)
 * TileGrid
-* Collision
+* [Collision](https://github.com/Warhead51707/SerpentEngine/wiki/Components#class-collison)
 * Sound
 * Tile
 * TileSet
@@ -172,6 +172,18 @@ Changes the coordinates of the current sprite.
 Draws the current sprite.
 
 `public override void Draw()`
+
+***
+
+# Class Collision
+
+Inherits: Component
+
+Collison is a component used to detect a collision between Game Objects.
+
+## Properties
+
+
 
 
 
